@@ -127,7 +127,7 @@ Query output screenshots are stored in the `/Output` folder:
 | `SQL/data_handling.sql` | Table creation, CSV loading, and indexing |
 | `SQL/analysis.sql`      | Business queries for insights             |
 | `README.md`             | Project documentation with details        |
-| `Output/`               | Query result screenshots & schema diagram |
+| `Output/`               | Query result screenshots                  |
 | `Data/`                 | Original Kaggle dataset CSV files         |
 
 ---
