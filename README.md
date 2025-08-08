@@ -98,14 +98,14 @@ Query output screenshots are stored in the `/Output` folder:
 
 | Screenshot                            | Description               |
 | ------------------------------------- | ------------------------- |
-| ![](output/01_total_revenue.png)      | Total Revenue             |
-| ![](output/02_revenue_by_month.png)   | Monthly Revenue Trend     |
-| ![](output/03_top_items.png)          | Top-Selling Products      |
-| ![](output/04_top_customers.png)      | Top Customers by Spending |
-| ![](output/05_store_performance.png)  | Revenue by Division       |
-| ![](output/06_payment_methods.png)    | Payment Method Usage      |
-| ![](output/07_monthly_growth.png)     | Month-over-Month Growth   |
-| ![](output/08_monthly_sales_view.png) | Monthly Sales Summary     |
+| ![](Output/01_total_revenue.png)      | Total Revenue             |
+| ![](Output/02_revenue_by_month.png)   | Monthly Revenue Trend     |
+| ![](Output/03_top_items.png)          | Top-Selling Products      |
+| ![](Output/04_top_customers.png)      | Top Customers by Spending |
+| ![](Output/05_store_performance.png)  | Revenue by Division       |
+| ![](Output/06_payment_methods.png)    | Payment Method Usage      |
+| ![](Output/07_monthly_growth.png)     | Month-over-Month Growth   |
+| ![](Output/08_monthly_sales_view.png) | Monthly Sales Summary     |
 
 ---
 
